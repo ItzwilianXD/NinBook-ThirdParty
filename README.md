@@ -1,71 +1,30 @@
-# NinBook 2.0.0 — Licencias y fuentes de terceros / Third-party licenses and sources
+# NinBook 2.0.0 — Licencias y fuentes de terceros
 
-Este repositorio está destinado a conservar y facilitar el acceso a las fuentes de componentes externos utilizados por NinBook. No contiene el código propio de NinBook.
+Repositorio público de licencias, avisos de derechos de autor y fuentes de componentes externos utilizados por NinBook 2.0.0 para Windows. El código fuente propio de NinBook no forma parte de este repositorio.
 
-This repository is intended to provide access to source archives of third-party components used by NinBook. It does not contain NinBook's proprietary source code.
+## Licencias y documentación
 
-## Archivos / Archives
+- [Licencias y avisos de terceros](licenses/2.0.0/THIRD-PARTY-NOTICES.txt)
+- [Avisos originales](licenses/2.0.0/NinBook.OriginalNotices.txt)
+- [Índice de componentes](licenses/2.0.0/README.md)
+- [Licencias originales](licenses/)
+- [Derechos y sustitución de bibliotecas LGPL](LGPL.md)
+- [Política de privacidad](PRIVACY.md)
+- [Términos de uso](TERMS.md)
 
-Los archivos originales se publican sin modificaciones en [Releases — 2.0.0](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/tag/thirdparty-2.0.0). / Original source archives are provided without modification under [Releases — 2.0.0](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/tag/thirdparty-2.0.0).
+## Fuentes externas
 
-| Componente | Versión del paquete | Archivo | Licencia declarada |
-|---|---|---|---|
-| VLC / VideoLAN.LibVLC.Windows | 3.0.24 | `vlc-3.0.24.tar.xz` | LGPL-2.1-or-later para libVLC; GPL y otras licencias según el componente |
-| LibVLCSharp | 3.10.2 | `libvlcsharp-3082c09ca955131c705fc4767fde03e9c4a14999.zip` | LGPL-2.1-or-later |
-| LibVLCSharp.Avalonia | 3.9.4 | `libvlcsharp-f08446b3fda43c7801b156a581fac8962bbf5466.zip` | LGPL-2.1-or-later |
-| TagLibSharp | 2.3.0 | `TagLibSharp-2.3.0.zip` | LGPL-2.1-only (según metadatos del paquete) |
+| Componente | Versión | Descarga |
+|---|---|---|
+| VLC | 3.0.24 | [TAR.XZ](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/vlc-3.0.24.tar.xz) |
+| LibVLCSharp | 3.10.2 | [ZIP](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/libvlcsharp-3082c09ca955131c705fc4767fde03e9c4a14999.zip) |
+| LibVLCSharp.Avalonia | 3.9.4 | [ZIP](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/libvlcsharp-f08446b3fda43c7801b156a581fac8962bbf5466.zip) |
+| TagLibSharp | 2.3.0 | [ZIP](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/TagLibSharp-2.3.0.zip) |
 
-## Descargas directas / Direct downloads
+[Publicación de fuentes](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/tag/thirdparty-2.0.0) · [SHA-256](SHA256SUMS.txt)
 
-- [vlc-3.0.24.tar.xz](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/vlc-3.0.24.tar.xz)
-- [libvlcsharp-3082c09ca955131c705fc4767fde03e9c4a14999.zip](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/libvlcsharp-3082c09ca955131c705fc4767fde03e9c4a14999.zip)
-- [libvlcsharp-f08446b3fda43c7801b156a581fac8962bbf5466.zip](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/libvlcsharp-f08446b3fda43c7801b156a581fac8962bbf5466.zip)
-- [TagLibSharp-2.3.0.zip](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/TagLibSharp-2.3.0.zip)
-- [SHA-256](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/SHA256SUMS.txt)
+Cada componente conserva sus propias licencias y avisos. Los archivos automáticos «Source code» de GitHub contienen una instantánea de este repositorio de documentación, no las fuentes propias de NinBook. Las condiciones de acceso al código correspondiente y los materiales de reenlace se describen en [LGPL.md](LGPL.md). La cobertura de fuentes nativas y el mecanismo de sustitución siguen sujetos a verificación.
 
-## Origen / Upstream
+## English
 
-- [VLC 3.0.24](https://download.videolan.org/videolan/vlc/3.0.24/)
-- [LibVLCSharp — revisión 3082c09](https://github.com/videolan/libvlcsharp/tree/3082c09ca955131c705fc4767fde03e9c4a14999)
-- [LibVLCSharp.Avalonia — revisión f08446b](https://github.com/videolan/libvlcsharp/tree/f08446b3fda43c7801b156a581fac8962bbf5466)
-- [TagLibSharp — etiqueta TaglibSharp-2.3.0.0](https://github.com/mono/taglib-sharp/tree/TaglibSharp-2.3.0.0)
-
-Cada componente conserva sus derechos de autor y licencias originales. Las copias de las licencias principales se encuentran en `licenses/`; los archivos de fuentes conservan sus propios avisos. Los scripts e instrucciones de compilación originales permanecen en los archivos de fuentes. Ninguna licencia única sustituye los términos de cada componente.
-
-Each component retains its original copyright and license terms. Main license copies are in `licenses/`; source archives retain their own notices and upstream build instructions. No repository-wide license supersedes individual component terms.
-
-## Integridad / Integrity
-
-`SHA256SUMS.txt` contiene las sumas calculadas de los archivos. El SHA-256 de VLC se contrastó con VideoLAN. Las demás sumas identifican las copias inspeccionadas y no constituyen firmas oficiales.
-
-## Licencias y avisos / Licenses and notices
-
-- [Avisos de terceros / Third-party notices](licenses/2.0.0/THIRD-PARTY-NOTICES.txt)
-- [Avisos originales recopilados / Collected original notices](licenses/2.0.0/NinBook.OriginalNotices.txt)
-- [Índice de componentes / Component index](licenses/2.0.0/README.md)
-- [Fuentes externas / Source archives](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/tag/thirdparty-2.0.0)
-
-Los avisos y licencias exigidos por la distribución deben acompañar también a NinBook para consulta sin conexión. Los materiales externos conservan sus propios derechos y términos.
-
-Required notices and licenses must also accompany NinBook for offline access. Third-party materials retain their respective copyrights and terms.
-
-## Licencias de los archivos fuente / Source archive licenses
-
-- [LibVLCSharp-3.10.2-LICENSE.txt](licenses/LibVLCSharp-3.10.2-LICENSE.txt)
-- [LibVLCSharp.Avalonia-3.9.4-LICENSE.txt](licenses/LibVLCSharp.Avalonia-3.9.4-LICENSE.txt)
-- [TagLibSharp-2.3.0-COPYING.txt](licenses/TagLibSharp-2.3.0-COPYING.txt)
-- [VLC-3.0.24-COPYING.LIB.txt](licenses/VLC-3.0.24-COPYING.LIB.txt)
-- [VLC-3.0.24-COPYING.txt](licenses/VLC-3.0.24-COPYING.txt)
-
-## Alcance / Scope
-
-Materiales preparados para NinBook 2.0.0, a partir de los componentes identificados durante la preparación de la publicación. La correspondencia con el instalador definitivo, la cobertura de fuentes de los módulos y dependencias nativas de VLC y las condiciones de sustitución o reenlace LGPL deben verificarse antes de la distribución. Esta recopilación no certifica por sí sola el cumplimiento de las licencias.
-
-Materials prepared for NinBook 2.0.0, based on components identified during release preparation. Final package matching, corresponding source coverage for VLC modules and native dependencies, and LGPL replacement or relinking requirements remain subject to verification before distribution. This collection alone is not a certification of license compliance.
-
-
-## Privacidad, términos y LGPL / Privacy, terms and LGPL
-
-- [Política de privacidad / Privacy policy](PRIVACY.md)
-- [Términos de uso / Terms of use](TERMS.md)
-- [LGPL: derechos y estado de las fuentes / Rights and source status](LGPL.md)
+Public third-party license notices and upstream source archives for NinBook 2.0.0 for Windows. This repository does not contain NinBook's proprietary source code. See the links above for notices, source archives, LGPL rights, privacy policy and terms. Each component retains its original license and copyright. GitHub's automatically generated source archives are snapshots of this documentation repository. Full corresponding native source coverage and the relinking route remain subject to verification.
