@@ -15,6 +15,14 @@ Los archivos originales se publican sin modificaciones en [Releases — 2.0.0](h
 | LibVLCSharp.Avalonia | 3.9.4 | `libvlcsharp-f08446b3fda43c7801b156a581fac8962bbf5466.zip` | LGPL-2.1-or-later |
 | TagLibSharp | 2.3.0 | `TagLibSharp-2.3.0.zip` | LGPL-2.1-only (según metadatos del paquete) |
 
+## Descargas directas / Direct downloads
+
+- [vlc-3.0.24.tar.xz](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/vlc-3.0.24.tar.xz)
+- [libvlcsharp-3082c09ca955131c705fc4767fde03e9c4a14999.zip](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/libvlcsharp-3082c09ca955131c705fc4767fde03e9c4a14999.zip)
+- [libvlcsharp-f08446b3fda43c7801b156a581fac8962bbf5466.zip](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/libvlcsharp-f08446b3fda43c7801b156a581fac8962bbf5466.zip)
+- [TagLibSharp-2.3.0.zip](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/TagLibSharp-2.3.0.zip)
+- [SHA-256](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/download/thirdparty-2.0.0/SHA256SUMS.txt)
+
 ## Origen / Upstream
 
 - [VLC 3.0.24](https://download.videolan.org/videolan/vlc/3.0.24/)
@@ -37,9 +45,17 @@ Each component retains its original copyright and license terms. Main license co
 - [Índice de componentes / Component index](licenses/2.0.0/README.md)
 - [Fuentes externas / Source archives](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/tag/thirdparty-2.0.0)
 
-Los avisos y licencias necesarios también acompañan a NinBook para consulta sin conexión. Los materiales externos conservan sus propios derechos y términos.
+Los avisos y licencias exigidos por la distribución deben acompañar también a NinBook para consulta sin conexión. Los materiales externos conservan sus propios derechos y términos.
 
-Required notices and licenses also accompany NinBook for offline access. Third-party materials retain their respective copyrights and terms.
+Required notices and licenses must also accompany NinBook for offline access. Third-party materials retain their respective copyrights and terms.
+
+## Licencias de los archivos fuente / Source archive licenses
+
+- [LibVLCSharp-3.10.2-LICENSE.txt](licenses/LibVLCSharp-3.10.2-LICENSE.txt)
+- [LibVLCSharp.Avalonia-3.9.4-LICENSE.txt](licenses/LibVLCSharp.Avalonia-3.9.4-LICENSE.txt)
+- [TagLibSharp-2.3.0-COPYING.txt](licenses/TagLibSharp-2.3.0-COPYING.txt)
+- [VLC-3.0.24-COPYING.LIB.txt](licenses/VLC-3.0.24-COPYING.LIB.txt)
+- [VLC-3.0.24-COPYING.txt](licenses/VLC-3.0.24-COPYING.txt)
 
 ## Alcance / Scope
 
