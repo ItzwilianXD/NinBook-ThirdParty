@@ -62,3 +62,10 @@ Required notices and licenses must also accompany NinBook for offline access. Th
 Materiales preparados para NinBook 2.0.0, a partir de los componentes identificados durante la preparación de la publicación. La correspondencia con el instalador definitivo, la cobertura de fuentes de los módulos y dependencias nativas de VLC y las condiciones de sustitución o reenlace LGPL deben verificarse antes de la distribución. Esta recopilación no certifica por sí sola el cumplimiento de las licencias.
 
 Materials prepared for NinBook 2.0.0, based on components identified during release preparation. Final package matching, corresponding source coverage for VLC modules and native dependencies, and LGPL replacement or relinking requirements remain subject to verification before distribution. This collection alone is not a certification of license compliance.
+
+
+## Privacidad, términos y LGPL / Privacy, terms and LGPL
+
+- [Política de privacidad / Privacy policy](PRIVACY.md)
+- [Términos de uso / Terms of use](TERMS.md)
+- [LGPL: derechos y estado de las fuentes / Rights and source status](LGPL.md)

@@ -20,6 +20,8 @@ NinBook incorpora bibliotecas de terceros que mantienen sus licencias originales
 
 Los avisos y licencias se consultan en la sección de licencias de NinBook y en el [repositorio público de terceros](https://github.com/ItzwilianXD/NinBook-ThirdParty). Las fuentes externas disponibles para esta versión se encuentran en [Releases de NinBook 2.0.0](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/tag/thirdparty-2.0.0). Para consultas o solicitudes relativas al código fuente correspondiente, contacte al desarrollador. Se respetarán las obligaciones de entrega y disponibilidad que resulten aplicables. Las fuentes de terceros no constituyen una publicación del código propietario de NinBook.
 
+Para ejercer los derechos de modificación y depuración de bibliotecas LGPL, se permite modificar la copia compilada para uso propio y realizar la ingeniería inversa necesaria para depurar esas modificaciones, en los términos de la licencia aplicable. Véase [Sustitución de bibliotecas y estado de las fuentes](LGPL.md).
+
 ## 4. Contenido y uso responsable
 
 El usuario conserva los derechos que posea sobre sus notas, documentos, imágenes, audios y demás contenidos. El uso de NinBook no transfiere esos derechos al desarrollador. El usuario debe disponer de los permisos necesarios para reproducir, grabar, importar, compartir o publicar contenidos de otras personas, y respetar sus derechos de autor, privacidad y demás derechos aplicables. El uso de NinBook no concede derechos sobre contenidos multimedia de terceros.
