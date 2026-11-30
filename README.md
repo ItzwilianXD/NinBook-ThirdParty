@@ -1,4 +1,4 @@
-# NinBook — Fuentes de terceros / Third-party sources
+# NinBook 2.0.0 — Licencias y fuentes de terceros / Third-party licenses and sources
 
 Este repositorio está destinado a conservar y facilitar el acceso a las fuentes de componentes externos utilizados por NinBook. No contiene el código propio de NinBook.
 
@@ -6,7 +6,7 @@ This repository is intended to provide access to source archives of third-party 
 
 ## Archivos / Archives
 
-Los archivos originales se publican sin modificaciones en [Releases](../../releases). / Original source archives are provided without modification under [Releases](../../releases).
+Los archivos originales se publican sin modificaciones en [Releases — 2.0.0](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/tag/thirdparty-2.0.0). / Original source archives are provided without modification under [Releases — 2.0.0](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/tag/thirdparty-2.0.0).
 
 | Componente | Versión del paquete | Archivo | Licencia declarada |
 |---|---|---|---|
@@ -30,8 +30,19 @@ Each component retains its original copyright and license terms. Main license co
 
 `SHA256SUMS.txt` contiene las sumas calculadas de los archivos. El SHA-256 de VLC se contrastó con VideoLAN. Las demás sumas identifican las copias inspeccionadas y no constituyen firmas oficiales.
 
+## Licencias y avisos / Licenses and notices
+
+- [Avisos de terceros / Third-party notices](licenses/2.0.0/THIRD-PARTY-NOTICES.txt)
+- [Avisos originales recopilados / Collected original notices](licenses/2.0.0/NinBook.OriginalNotices.txt)
+- [Índice de componentes / Component index](licenses/2.0.0/README.md)
+- [Fuentes externas / Source archives](https://github.com/ItzwilianXD/NinBook-ThirdParty/releases/tag/thirdparty-2.0.0)
+
+Los avisos y licencias necesarios también acompañan a NinBook para consulta sin conexión. Los materiales externos conservan sus propios derechos y términos.
+
+Required notices and licenses also accompany NinBook for offline access. Third-party materials retain their respective copyrights and terms.
+
 ## Alcance / Scope
 
-Revisión inicial basada en el MSIX de NinBook 1.9.0.0 (x64), no en un instalador definitivo 2.0.0.0. Las revisiones de las dos DLL LibVLCSharp coinciden con los identificadores de compilación del MSIX; TagLibSharp coincide en versión. Falta confirmar la correspondencia completa de las fuentes de TagLibSharp, las opciones de compilación de VLC y las fuentes de las dependencias nativas y plugins redistribuidos. Esta recopilación no certifica por sí sola el cumplimiento de GPL/LGPL. Se deben atender también las condiciones de entrega de fuentes y sustitución o reenlace aplicables.
+Materiales preparados para NinBook 2.0.0, a partir de los componentes identificados durante la preparación de la publicación. La correspondencia con el instalador definitivo, la cobertura de fuentes de los módulos y dependencias nativas de VLC y las condiciones de sustitución o reenlace LGPL deben verificarse antes de la distribución. Esta recopilación no certifica por sí sola el cumplimiento de las licencias.
 
-Initial review based on NinBook 1.9.0.0 x64 MSIX. Both LibVLCSharp assembly revision identifiers match; TagLibSharp version matches. Full corresponding source coverage, VLC build configuration and redistributed native dependencies remain to be verified. This collection alone is not a certification of GPL/LGPL compliance.
+Materials prepared for NinBook 2.0.0, based on components identified during release preparation. Final package matching, corresponding source coverage for VLC modules and native dependencies, and LGPL replacement or relinking requirements remain subject to verification before distribution. This collection alone is not a certification of license compliance.
